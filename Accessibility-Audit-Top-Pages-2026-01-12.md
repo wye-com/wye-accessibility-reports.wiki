@@ -5,7 +5,7 @@ Days: 90
 ### WYE
 1. [x] `https://wye.com/` 
 	- 1,335 pageviews - [Last Audited: 2026-01-12]
-	- #### Edits
+	#### Edits
 		- (pending) Elements must meet minimum color contrast ratio
 2. [x] `https://wye.com/resources/intro-to-print-mis/` - 20 pageviews - [Last Audited: 2026-01-12]
 	- Fixed footer heading hierarchy: Changed footer section headings from `<h4>` to `<h2>` with `h5` class for proper semantic structure
