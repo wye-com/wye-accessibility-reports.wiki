@@ -122,7 +122,7 @@ https://wye.com/
 5. [x] `https://wye.com/sight/support-pricing/` - 8 pageviews - [Last Audited: 2026-01-12]
 	- (pending) Elements must meet minimum color contrast ratio
 6. [x] `https://wye.com/sight/blog/what-is-microsoft-power-bi/` - 7 pageviews - [Last Audited: 2026-01-12]
-	- Fixed heading hierarchy: Changed "Table of Contents" heading from `<h4>` to `<h2>` to follow proper heading order (h1 → h2) - [DU Heading Levels](https://dequeuniversity.com/rules/axe/4.11/heading-order?application=AxeChrome)
+	- Fixed heading hierarchy: Changed "Table of Contents" heading from `<h4>` to `<h2>` to follow proper heading order (h1 → h2) - <a href="https://dequeuniversity.com/rules/axe/4.11/heading-order?application=AxeChrome" target="_blank" rel="noopener noreferrer">DU Heading Levels</a>
 	- Fixed Table of Contents JavaScript: Rewrote from jQuery to vanilla JS to resolve "jQuery is not defined" error on production
 	- Fixed TOC responsive behavior: Removed JavaScript that was removing `hidden` class, allowing CSS (`hidden lg:flex`) to control visibility properly
 	- Fixed TOC content: Excluded TOC's own "Table of Contents" heading from appearing as first link in the TOC list
