@@ -7,13 +7,13 @@ Fetching analytics data for all WYE subsites. Property ID: 478143098. Days: 90
 https://wye.com/
 
 1. [x] `https://wye.com/` - 1,335 pageviews - [Last Audited: 2026-01-12]
-	- (pending) Elements must meet minimum color contrast ratio
+	- (pending) Elements must meet minimum color contrast ratio - [DU Color Contrast](https://dequeuniversity.com/rules/axe/4.11/color-contrast?application=AxeChrome)
 2. [x] `https://wye.com/resources/intro-to-print-mis/` - 20 pageviews - [Last Audited: 2026-01-12]
-	- Fixed footer heading hierarchy: Changed footer section headings from `<h4>` to `<h2>` with `h5` class for proper semantic structure
-	- Added ARIA labels to social media links in footer for better screen reader accessibility
-	- (pending) Elements must meet minimum color contrast ratio
+	- Fixed footer heading hierarchy: Changed footer section headings from `<h4>` to `<h2>` with `h5` class for proper semantic structure - [DU Heading Levels](https://dequeuniversity.com/rules/axe/4.11/heading-order?application=AxeChrome)
+	- Added ARIA labels to social media links in footer for better screen reader accessibility - [DU ARIA Labels](https://dequeuniversity.com/rules/axe/4.11/aria-label?application=AxeChrome)
+	- (pending) Elements must meet minimum color contrast ratio - [DU Color Contrast](https://dequeuniversity.com/rules/axe/4.11/color-contrast?application=AxeChrome)
 3. [x] `https://wye.com/privacy-policy/` - 18 pageviews - [Last Audited: 2026-01-12]
-	- (pending) Elements must meet minimum color contrast ratio
+	- (pending) Elements must meet minimum color contrast ratio - [DU Color Contrast](https://dequeuniversity.com/rules/axe/4.11/color-contrast?application=AxeChrome)
 4. [x] `https://wye.com/blog/` - 6 pageviews - [Last Audited: 2026-01-12]
 	- Noindex
 5. [x] `https://wye.com/success-inquiry/` - 6 pageviews - [Last Audited: 2026-01-12]
@@ -53,22 +53,22 @@ https://wye.com/
 
 ## WYE Core (wye.com/core/)
 1. [x] `https://wye.com/core/` - 73 pageviews - [Last Audited: 2026-01-12]
-	- Scan passes. Only color contrast issues.
+	- Scan passes. Only color contrast issues - [DU Color Contrast](https://dequeuniversity.com/rules/axe/4.11/color-contrast?application=AxeChrome)
 2. [x] `https://wye.com/core/about/` - 31 pageviews - [Last Audited: 2026-01-12]
-	- Scan passes. Only color contrast issues.
+	- Scan passes. Only color contrast issues - [DU Color Contrast](https://dequeuniversity.com/rules/axe/4.11/color-contrast?application=AxeChrome)
 3. [x] `https://wye.com/core/dynamics-365/` - 23 pageviews - [Last Audited: 2026-01-12]
-	- Scan passes. Only color contrast issues.
+	- Scan passes. Only color contrast issues - [DU Color Contrast](https://dequeuniversity.com/rules/axe/4.11/color-contrast?application=AxeChrome)
 4. [x] `https://wye.com/core/services/` - 21 pageviews - [Last Audited: 2026-01-12]
-	- Scan passes. Only color contrast issues.
+	- Scan passes. Only color contrast issues - [DU Color Contrast](https://dequeuniversity.com/rules/axe/4.11/color-contrast?application=AxeChrome)
 5. [x] `https://wye.com/core/pricing/` - 18 pageviews - [Last Audited: 2026-01-12]
-	- Scan passes. Only color contrast issues.
+	- Scan passes. Only color contrast issues - [DU Color Contrast](https://dequeuniversity.com/rules/axe/4.11/color-contrast?application=AxeChrome)
 6. [x] `https://wye.com/core/contact-us/` - 16 pageviews - [Last Audited: 2026-01-12]
-	- Scan passes. Only color contrast issues.
+	- Scan passes. Only color contrast issues - [DU Color Contrast](https://dequeuniversity.com/rules/axe/4.11/color-contrast?application=AxeChrome)
 7. [x] `https://wye.com/core/blog/post-understanding-business-central-licesnsing-and-functionality/` - 13 pageviews - [Last Audited: 2026-01-12]
 	- ![blog post before](./screenshot-changes/core/CleanShot-2026-01-12-at-18.01.50.png)
 	- ![blog post after](./screenshot-changes/core/CleanShot-2026-01-12-at-18.03.04.png)
 8. [x] `https://wye.com/core/request-a-demo/` - 9 pageviews - [Last Audited: 2026-01-12]
-	- Scan passes. Only color contrast issues.
+	- Scan passes. Only color contrast issues - [DU Color Contrast](https://dequeuniversity.com/rules/axe/4.11/color-contrast?application=AxeChrome)
 9. [x] `https://wye.com/core/blog/` - 8 pageviews - [Last Audited: 2026-01-12]
 	- ![blog before](./screenshot-changes/core/CleanShot-2026-01-12-at-17.35.46.png)
 	- ![blog after](./screenshot-changes/core/CleanShot-2026-01-12-at-17.54.39.png)
@@ -110,37 +110,37 @@ https://wye.com/
 
 ## WYE Sight (wye.com/sight/)
 1. [x] `https://wye.com/sight/` - 34 pageviews - [Last Audited: 2026-01-12]
-	- Added `aria-label="Wye Sight Home"` to logo link in header for screen reader accessibility
-	- Fixed `<main>` element structure by removing erroneous `</main>` tags from hero block templates (`hero-homepage.blade.php` and `hero-page.blade.php`) that were closing the main landmark prematurely, causing all content sections to render outside the main element
-	- (pending) Elements must meet minimum color contrast ratio
+	- Added `aria-label="Wye Sight Home"` to logo link in header for screen reader accessibility - [DU ARIA Labels](https://dequeuniversity.com/rules/axe/4.11/aria-label?application=AxeChrome)
+	- Fixed `<main>` element structure by removing erroneous `</main>` tags from hero block templates (`hero-homepage.blade.php` and `hero-page.blade.php`) that were closing the main landmark prematurely, causing all content sections to render outside the main element - [DU Main Landmark](https://dequeuniversity.com/rules/axe/4.11/landmark-one-main?application=AxeChrome)
+	- (pending) Elements must meet minimum color contrast ratio - [DU Color Contrast](https://dequeuniversity.com/rules/axe/4.11/color-contrast?application=AxeChrome)
 2. [x] `https://wye.com/sight/contact/` - 16 pageviews - [Last Audited: 2026-01-12]
-	- (pending) Elements must meet minimum color contrast ratio
+	- (pending) Elements must meet minimum color contrast ratio - [DU Color Contrast](https://dequeuniversity.com/rules/axe/4.11/color-contrast?application=AxeChrome)
 3. [x] `https://wye.com/sight/products/jet-reports/` - 9 pageviews - [Last Audited: 2026-01-12]
-	- (pending) Elements must meet minimum color contrast ratio
+	- (pending) Elements must meet minimum color contrast ratio - [DU Color Contrast](https://dequeuniversity.com/rules/axe/4.11/color-contrast?application=AxeChrome)
 4. [x] `https://wye.com/sight/about/` - 8 pageviews - [Last Audited: 2026-01-12]
-	- (pending) Elements must meet minimum color contrast ratio
+	- (pending) Elements must meet minimum color contrast ratio - [DU Color Contrast](https://dequeuniversity.com/rules/axe/4.11/color-contrast?application=AxeChrome)
 5. [x] `https://wye.com/sight/support-pricing/` - 8 pageviews - [Last Audited: 2026-01-12]
-	- (pending) Elements must meet minimum color contrast ratio
+	- (pending) Elements must meet minimum color contrast ratio - [DU Color Contrast](https://dequeuniversity.com/rules/axe/4.11/color-contrast?application=AxeChrome)
 6. [x] `https://wye.com/sight/blog/what-is-microsoft-power-bi/` - 7 pageviews - [Last Audited: 2026-01-12]
 	- Fixed heading hierarchy: Changed "Table of Contents" heading from `<h4>` to `<h2>` to follow proper heading order (h1 → h2) - [DU Heading Levels](https://dequeuniversity.com/rules/axe/4.11/heading-order?application=AxeChrome)
 	- Fixed Table of Contents JavaScript: Rewrote from jQuery to vanilla JS to resolve "jQuery is not defined" error on production
 	- Fixed TOC responsive behavior: Removed JavaScript that was removing `hidden` class, allowing CSS (`hidden lg:flex`) to control visibility properly
 	- Fixed TOC content: Excluded TOC's own "Table of Contents" heading from appearing as first link in the TOC list
-	- (pending) Elements must meet minimum color contrast ratio
+	- (pending) Elements must meet minimum color contrast ratio - [DU Color Contrast](https://dequeuniversity.com/rules/axe/4.11/color-contrast?application=AxeChrome)
 7. [x] `https://wye.com/sight/contact-help-desk/` - 7 pageviews - [Last Audited: 2026-01-12]
-	- (pending) Elements must meet minimum color contrast ratio
+	- (pending) Elements must meet minimum color contrast ratio - [DU Color Contrast](https://dequeuniversity.com/rules/axe/4.11/color-contrast?application=AxeChrome)
 8. [x] `https://wye.com/sight/products/jet-analytics/` - 7 pageviews - [Last Audited: 2026-01-12]
-	- (pending) Elements must meet minimum color contrast ratio
+	- (pending) Elements must meet minimum color contrast ratio - [DU Color Contrast](https://dequeuniversity.com/rules/axe/4.11/color-contrast?application=AxeChrome)
 9. [x] `https://wye.com/sight/resources/` - 7 pageviews - [Last Audited: 2026-01-12]
-	- Fixed heading order: Changed resource card category (e.g. "Brochure") from `<h5>` to `<span>` and card title from `<h4>` to `<p>` so they are not document headings; page outline is now only the h1 "Resources"
-	- (pending) Elements must meet minimum color contrast ratio
+	- Fixed heading order: Changed resource card category (e.g. "Brochure") from `<h5>` to `<span>` and card title from `<h4>` to `<p>` so they are not document headings; page outline is now only the h1 "Resources" - [DU Heading Levels](https://dequeuniversity.com/rules/axe/4.11/heading-order?application=AxeChrome)
+	- (pending) Elements must meet minimum color contrast ratio - [DU Color Contrast](https://dequeuniversity.com/rules/axe/4.11/color-contrast?application=AxeChrome)
 10. [x] `https://wye.com/sight/services/data-science-consulting/` - 6 pageviews - [Last Audited: 2026-01-12]
-	- (pending) Elements must meet minimum color contrast ratio
+	- (pending) Elements must meet minimum color contrast ratio - [DU Color Contrast](https://dequeuniversity.com/rules/axe/4.11/color-contrast?application=AxeChrome)
 
 ## WYE AI (wye.com/ai/)
 1. [x] `https://wye.com/ai/` - 5 pageviews - [Last Audited: 2026-01-12]
-	- (pending) Elements must meet minimum color contrast ratio
+	- (pending) Elements must meet minimum color contrast ratio - [DU Color Contrast](https://dequeuniversity.com/rules/axe/4.11/color-contrast?application=AxeChrome)
 
 ## WYE Q (wye.com/q/)
 1. [x] `https://wye.com/q/` - ? pageviews - [Last Audited: 2026-01-12]
-	- (pending) Elements must meet minimum color contrast ratio
+	- (pending) Elements must meet minimum color contrast ratio - [DU Color Contrast](https://dequeuniversity.com/rules/axe/4.11/color-contrast?application=AxeChrome)
