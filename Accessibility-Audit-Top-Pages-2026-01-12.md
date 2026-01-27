@@ -2,11 +2,9 @@ Fetching analytics data for all WYE subsites...
 Property ID: 478143098
 Days: 90
 
-### WYE
-1. [x] `https://wye.com/` 
-	- 1,335 pageviews - [Last Audited: 2026-01-12]
-	#### Edits
-		- (pending) Elements must meet minimum color contrast ratio
+## WYE
+1. [x] `https://wye.com/` - 1,335 pageviews - [Last Audited: 2026-01-12]
+	- (pending) Elements must meet minimum color contrast ratio
 2. [x] `https://wye.com/resources/intro-to-print-mis/` - 20 pageviews - [Last Audited: 2026-01-12]
 	- Fixed footer heading hierarchy: Changed footer section headings from `<h4>` to `<h2>` with `h5` class for proper semantic structure
 	- Added ARIA labels to social media links in footer for better screen reader accessibility
@@ -17,16 +15,12 @@ Days: 90
 	- Noindex
 5. [x] `https://wye.com/success-inquiry/` - 6 pageviews - [Last Audited: 2026-01-12]
 	- Noindex
-6. [x] `https://wye.com/ai/` - 5 pageviews - [Last Audited: 2026-01-12]
-	- (pending) Elements must meet minimum color contrast ratio
-7. [x] `https://wye.com/q/` - 1 pageviews - [Last Audited: 2026-01-12]
-	- (pending) Elements must meet minimum color contrast ratio
-8. [x] `https://wye.com/careers/` - 5 pageviews - [Last Audited: 2026-01-12]
+6. [x] `https://wye.com/careers/` - 5 pageviews - [Last Audited: 2026-01-12]
 	- Noindex
-9. [x] `https://wye.com/f/tenant` - 4 pageviews - [Last Audited: 2026-01-12]
+7. [x] `https://wye.com/f/tenant` - 4 pageviews - [Last Audited: 2026-01-12]
 	- Noindex
 
-### Cares (wye.com/cares/)
+## WYE Cares (wye.com/cares/)
 1. [x] `https://wye.com/cares/` - 58 pageviews - [Last Audited: 2026-01-12]
 	- ![cares homepage before](./screenshot-changes/cares/CleanShot-2026-01-12-at-16.22.38.png)
 	- ![cares homepage after](./screenshot-changes/cares/CleanShot-2026-01-12-at-16.32.10.png)
@@ -54,7 +48,7 @@ Days: 90
 	- ![blog after](./screenshot-changes/cares/CleanShot-2026-01-12-at-17.15.14.png)
 
 
-### Core (wye.com/core/)
+## WYE Core (wye.com/core/)
 1. [x] `https://wye.com/core/` - 73 pageviews - [Last Audited: 2026-01-12]
 	- Scan passes. Only color contrast issues.
 2. [x] `https://wye.com/core/about/` - 31 pageviews - [Last Audited: 2026-01-12]
@@ -79,7 +73,7 @@ Days: 90
 	- ![blog post before](./screenshot-changes/core/CleanShot-2026-01-12-at-18.05.12.png)
 	- ![blog post after](./screenshot-changes/core/CleanShot-2026-01-12-at-18.16.48.png)
 
-### Print (wye.com/print/)
+## WYE Print (wye.com/print/)
 1. [x] `https://wye.com/print/promos/print-mis-software-demo/` - 585 pageviews - [Last Audited: 2026-01-12]
 	- ![print/promos/print-mis-software-demo Accessibility audit screenshot](./screenshot-changes/CleanShot-2026-01-12-at-12.57.00.png)
 2. [x] `https://wye.com/print/` - 430 pageviews - [Last Audited: 2026-01-12]
@@ -111,7 +105,7 @@ Days: 90
 	- after
 		- ![resources after](./screenshot-changes/CleanShot-2026-01-12-at-15.47.54.png)
 
-### Sight (wye.com/sight/)
+## WYE Sight (wye.com/sight/)
 1. [x] `https://wye.com/sight/` - 34 pageviews - [Last Audited: 2026-01-12]
 	- Added `aria-label="Wye Sight Home"` to logo link in header for screen reader accessibility
 	- Fixed `<main>` element structure by removing erroneous `</main>` tags from hero block templates (`hero-homepage.blade.php` and `hero-page.blade.php`) that were closing the main landmark prematurely, causing all content sections to render outside the main element
@@ -140,6 +134,10 @@ Days: 90
 10. [x] `https://wye.com/sight/services/data-science-consulting/` - 6 pageviews - [Last Audited: 2026-01-12]
 	- (pending) Elements must meet minimum color contrast ratio
 
-### AI (wye.com/ai/)
-1. [x] `https://wye.com/ai/` - 1 pageview
+## WYE AI (wye.com/ai/)
+1. [x] `https://wye.com/ai/` - 5 pageviews - [Last Audited: 2026-01-12]
+	- (pending) Elements must meet minimum color contrast ratio
+
+## WYE Q (wye.com/q/)
+1. [x] `https://wye.com/q/` - ? pageviews - [Last Audited: 2026-01-12]
 	- (pending) Elements must meet minimum color contrast ratio
