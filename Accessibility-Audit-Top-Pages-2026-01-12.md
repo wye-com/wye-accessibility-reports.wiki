@@ -38,6 +38,9 @@ https://wye.com/
 	- Noindex
 
 ## WYE Cares (wye.com/cares/)
+
+https://wye.com/cares
+
 1. [x] `https://wye.com/cares/`
 
 	58 pageviews - [Last Audited: 2026-01-12]
@@ -86,6 +89,9 @@ https://wye.com/
 
 
 ## WYE Core (wye.com/core/)
+
+https://wye.com/core
+
 1. [x] `https://wye.com/core/`
 
 	73 pageviews - [Last Audited: 2026-01-12]
@@ -131,6 +137,9 @@ https://wye.com/
 	- ![blog post after](./screenshot-changes/core/CleanShot-2026-01-12-at-18.16.48.png)
 
 ## WYE Print (wye.com/print/)
+
+https://wye.com/print
+
 1. [x] `https://wye.com/print/promos/print-mis-software-demo/`
 
 	585 pageviews - [Last Audited: 2026-01-12]
@@ -183,6 +192,9 @@ https://wye.com/
 		- ![resources after](./screenshot-changes/CleanShot-2026-01-12-at-15.47.54.png)
 
 ## WYE Sight (wye.com/sight/)
+
+https://wye.com/sight
+
 1. [x] `https://wye.com/sight/`
 
 	34 pageviews - [Last Audited: 2026-01-12]
@@ -232,12 +244,18 @@ https://wye.com/
 	- (pending) Elements must meet minimum color contrast ratio - [DU Color Contrast](https://dequeuniversity.com/rules/axe/4.11/color-contrast?application=AxeChrome)
 
 ## WYE AI (wye.com/ai/)
+
+https://wye.com/ai
+
 1. [x] `https://wye.com/ai/`
 
 	5 pageviews - [Last Audited: 2026-01-12]
 	- (pending) Elements must meet minimum color contrast ratio - [DU Color Contrast](https://dequeuniversity.com/rules/axe/4.11/color-contrast?application=AxeChrome)
 
 ## WYE Q (wye.com/q/)
+
+https://wye.com/q
+
 1. [x] `https://wye.com/q/`
 
 	? pageviews - [Last Audited: 2026-01-12]
