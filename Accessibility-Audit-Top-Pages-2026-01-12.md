@@ -109,7 +109,9 @@ https://wye.com/
 		- ![resources after](./screenshot-changes/CleanShot-2026-01-12-at-15.47.54.png)
 
 ## WYE Sight (wye.com/sight/)
-1. [x] `https://wye.com/sight/` - 34 pageviews - [Last Audited: 2026-01-12]
+1. [x] `https://wye.com/sight/`
+
+	34 pageviews - [Last Audited: 2026-01-12]
 	- Added `aria-label="Wye Sight Home"` to logo link in header for screen reader accessibility - [DU ARIA Labels](https://dequeuniversity.com/rules/axe/4.11/aria-label?application=AxeChrome)
 	- Fixed `<main>` element structure by removing erroneous `</main>` tags from hero block templates (`hero-homepage.blade.php` and `hero-page.blade.php`) that were closing the main landmark prematurely, causing all content sections to render outside the main element - [DU Main Landmark](https://dequeuniversity.com/rules/axe/4.11/landmark-one-main?application=AxeChrome)
 	- (pending) Elements must meet minimum color contrast ratio - [DU Color Contrast](https://dequeuniversity.com/rules/axe/4.11/color-contrast?application=AxeChrome)
