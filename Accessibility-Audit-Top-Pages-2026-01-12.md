@@ -1,8 +1,6 @@
 # January 12, 2026 Audit
 
-Fetching analytics data for all WYE subsites...
-Property ID: 478143098
-Days: 90
+Fetching analytics data for all WYE subsites. Property ID: 478143098. Days: 90
 
 ## WYE
 
