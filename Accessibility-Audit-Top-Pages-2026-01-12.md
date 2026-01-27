@@ -1,8 +1,13 @@
+# January 12, 2026 Audit
+
 Fetching analytics data for all WYE subsites...
 Property ID: 478143098
 Days: 90
 
 ## WYE
+
+https://wye.com/
+
 1. [x] `https://wye.com/` - 1,335 pageviews - [Last Audited: 2026-01-12]
 	- (pending) Elements must meet minimum color contrast ratio
 2. [x] `https://wye.com/resources/intro-to-print-mis/` - 20 pageviews - [Last Audited: 2026-01-12]
