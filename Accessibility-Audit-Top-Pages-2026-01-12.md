@@ -173,7 +173,8 @@ https://wye.com/print
 		- ![print/pricing after](./screenshot-changes/CleanShot-2026-01-12-at-15.20.55.png)
 	
 	- ### Color contrast
-	
+		<details>
+		<summary>Navigation</summary>
 		Failing with current color
 		
 		![current colors](./screenshot-changes/print-color-contrast.png)
@@ -185,7 +186,7 @@ https://wye.com/print
 		Acceptable contrast
 		
 		![full pass](./screenshot-changes/print-color-contrast-full-pass.png)
-		
+		</details>
 7. [x] `https://wye.com/print/your-questions/what-is-printvis/`
 
 	46 pageviews - [Last Audited: 2026-01-12]
