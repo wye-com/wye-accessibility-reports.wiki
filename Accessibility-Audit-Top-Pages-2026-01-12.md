@@ -168,7 +168,7 @@ https://wye.com/print
 
 	61 pageviews - [Last Audited: 2026-01-12]
 	
-	_Heading levels_ - [DU Heading Levels](https://dequeuniversity.com/rules/axe/4.11/heading-order?application=AxeChrome)
+	### Heading levels - [DU Heading Levels](https://dequeuniversity.com/rules/axe/4.11/heading-order?application=AxeChrome)
 	
 		Before
 		
@@ -178,7 +178,7 @@ https://wye.com/print
 		
 			![print/pricing after](./screenshot-changes/CleanShot-2026-01-12-at-15.20.55.png)
 	
-	_Color contrast_
+	### Color contrast
 	
 		Navigation failing with current color
 		
