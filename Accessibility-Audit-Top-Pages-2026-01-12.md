@@ -185,15 +185,15 @@ https://wye.com/print
 			- ![current colors](./screenshot-changes/print-color-contrast.png)
 		
 		<details>
-		<summary>Navigation Color Options</summary>
-		
-		Minimal contrast color
-		
-		![aaa fail](./screenshot-changes/print-color-contrast-aaa-fail.png)
-		
-		Acceptable contrast
-		
-		![full pass](./screenshot-changes/print-color-contrast-full-pass.png)
+			<summary>Navigation Color Options</summary>
+			
+			Minimal contrast color
+			
+			![aaa fail](./screenshot-changes/print-color-contrast-aaa-fail.png)
+			
+			Acceptable contrast
+			
+			![full pass](./screenshot-changes/print-color-contrast-full-pass.png)
 		</details>
 		
 - `https://wye.com/print/your-questions/what-is-printvis/`
