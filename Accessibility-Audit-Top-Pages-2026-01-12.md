@@ -171,8 +171,11 @@ https://wye.com/print
 		- ![print/pricing before](./screenshot-changes/CleanShot-2026-01-12-at-15.18.27.png)
 	- after
 		- ![print/pricing after](./screenshot-changes/CleanShot-2026-01-12-at-15.20.55.png)
-	- color contrast
-		- ![resources before](./screenshot-changes/print-color-contrast.png)
+	
+	- ### Color contrast
+		![current colors](./screenshot-changes/print-color-contrast.png)
+		![aaa fail](./screenshot-changes/print-color-contrast-aaa-fail.png)
+		![full pass](./screenshot-changes/print-color-contrast-full-pass.png)
 7. [x] `https://wye.com/print/your-questions/what-is-printvis/`
 
 	46 pageviews - [Last Audited: 2026-01-12]
