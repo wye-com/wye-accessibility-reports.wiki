@@ -140,35 +140,35 @@ https://wye.com/core
 
 https://wye.com/print
 
-1. `https://wye.com/print/promos/print-mis-software-demo/`
+- `https://wye.com/print/promos/print-mis-software-demo/`
 
 	585 pageviews - [Last Audited: 2026-01-12]
 	- ![print/promos/print-mis-software-demo Accessibility audit screenshot](./screenshot-changes/CleanShot-2026-01-12-at-12.57.00.png)
-2. `https://wye.com/print/`
+- `https://wye.com/print/`
 
 	430 pageviews - [Last Audited: 2026-01-12]
 	- ![print/promos/print-mis-software-demo Accessibility audit screenshot](./screenshot-changes/CleanShot-2026-01-12-at-13.18.39.png)
-3. `https://wye.com/print/careers/`
+- `https://wye.com/print/careers/`
 
 	100 pageviews - [Last Audited: 2026-01-12]
 	- ![careers removal from footer](./screenshot-changes/CleanShot-2026-01-12-at-13.40.32.png)
 	- ![careers removal done](./screenshot-changes/CleanShot-2026-01-12-at-13.42.08.png)
-4. `https://wye.com/print/blog/print/how-the-print-industry-is-evolving/`
+- `https://wye.com/print/blog/print/how-the-print-industry-is-evolving/`
 
 	82 pageviews - [Last Audited: 2026-01-12]
 	- ![print/blog/print/how-the-print-industry-is-evolving](./screenshot-changes/CleanShot-2026-01-12-at-13.43.50.png)
-5. `https://wye.com/print/wye-us/`
+- `https://wye.com/print/wye-us/`
 
 	62 pageviews - [Last Audited: 2026-01-12]
 	- before
 		- ![print/wye-us accessibility](./screenshot-changes/CleanShot-2026-01-12-at-13.44.48.png)
 	- after
 		- ![print/wye-us accessibility after](./screenshot-changes/CleanShot-2026-01-12-at-14.43.29.png)
-6. `https://wye.com/print/pricing/`
+- `https://wye.com/print/pricing/`
 
 	61 pageviews - [Last Audited: 2026-01-12]
 	
-	### Heading levels - [DU Heading Levels](https://dequeuniversity.com/rules/axe/4.11/heading-order?application=AxeChrome)
+	- _Heading levels_ - [DU Heading Levels](https://dequeuniversity.com/rules/axe/4.11/heading-order?application=AxeChrome)
 	
 		- Before
 		
@@ -178,7 +178,7 @@ https://wye.com/print
 		
 			- ![print/pricing after](./screenshot-changes/CleanShot-2026-01-12-at-15.20.55.png)
 	
-	### Color contrast
+	- _Color contrast_
 	
 		- Navigation failing with current color
 		
@@ -196,19 +196,19 @@ https://wye.com/print
 		![full pass](./screenshot-changes/print-color-contrast-full-pass.png)
 		</details>
 		
-7. `https://wye.com/print/your-questions/what-is-printvis/`
+- `https://wye.com/print/your-questions/what-is-printvis/`
 
 	46 pageviews - [Last Audited: 2026-01-12]
 	- ![your questions what is printvis](./screenshot-changes/CleanShot-2026-01-12-at-15.23.03.png)
-8. `https://wye.com/print/wye-us/wye-we-do-what-we-do/`
+- `https://wye.com/print/wye-us/wye-we-do-what-we-do/`
 
 	43 pageviews - [Last Audited: 2026-01-12]
 	- ![wye we do what we do](./screenshot-changes/CleanShot-2026-01-12-at-15.23.49.png)
-9. `https://wye.com/print/features/estimating-quoting/`
+- `https://wye.com/print/features/estimating-quoting/`
 
 	33 pageviews - [Last Audited: 2026-01-12]
 	- ![estimating and quoting](./screenshot-changes/CleanShot-2026-01-12-at-15.24.34.png)
-10. `https://wye.com/print/resources/`
+- `https://wye.com/print/resources/`
 
 	32 pageviews - [Last Audited: 2026-01-12]
 	- before
