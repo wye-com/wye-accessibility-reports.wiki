@@ -42,6 +42,7 @@ https://wye.com/
 </details>
 
 <details>
+
 <summary><h3>WYE Cares</h3></summary>
 
 https://wye.com/cares
@@ -92,7 +93,7 @@ https://wye.com/cares
 	- ![blog before](./screenshot-changes/cares/CleanShot-2026-01-12-at-17.01.07.png)
 	- ![blog after](./screenshot-changes/cares/CleanShot-2026-01-12-at-17.15.14.png)
 
-</summary>
+</details>
 
 ## WYE Core (wye.com/core/)
 
