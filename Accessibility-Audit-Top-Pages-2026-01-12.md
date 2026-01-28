@@ -2,7 +2,9 @@
 
 Fetching analytics data for all WYE subsites. Property ID: 478143098. Days: 90
 
-## WYE
+<details>
+
+<summary><h3>WYE</h3></summary>
 
 https://wye.com/
 
@@ -36,6 +38,8 @@ https://wye.com/
 
 	4 pageviews - [Last Audited: 2026-01-12]
 	- Noindex
+
+</details>
 
 ## WYE Cares (wye.com/cares/)
 
