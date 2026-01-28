@@ -167,12 +167,18 @@ https://wye.com/print
 6. [x] `https://wye.com/print/pricing/`
 
 	61 pageviews - [Last Audited: 2026-01-12]
-	- Before
-		- ![print/pricing before](./screenshot-changes/CleanShot-2026-01-12-at-15.18.27.png)
-	- after
-		- ![print/pricing after](./screenshot-changes/CleanShot-2026-01-12-at-15.20.55.png)
 	
-	### Color contrast
+	- Heading levels
+	
+		- Before
+		
+			- ![print/pricing before](./screenshot-changes/CleanShot-2026-01-12-at-15.18.27.png)
+			
+		- After - [DU Heading Levels](https://dequeuniversity.com/rules/axe/4.11/heading-order?application=AxeChrome)
+		
+			- ![print/pricing after](./screenshot-changes/CleanShot-2026-01-12-at-15.20.55.png)
+	
+	- ### Color contrast
 		<details>
 		<summary>Navigation</summary>
 		
