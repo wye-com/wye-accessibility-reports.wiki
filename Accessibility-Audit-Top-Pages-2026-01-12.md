@@ -173,13 +173,14 @@ https://wye.com/print
 		- ![print/pricing after](./screenshot-changes/CleanShot-2026-01-12-at-15.20.55.png)
 	
 	- ### Color contrast
-		Failing with current color
+	
+		Failing with current color\
 		![current colors](./screenshot-changes/print-color-contrast.png)
 		
-		Minimal contrast color
+		Minimal contrast color\
 		![aaa fail](./screenshot-changes/print-color-contrast-aaa-fail.png)
 		
-		Acceptable contrast
+		Acceptable contrast\
 		![full pass](./screenshot-changes/print-color-contrast-full-pass.png)
 		
 7. [x] `https://wye.com/print/your-questions/what-is-printvis/`
