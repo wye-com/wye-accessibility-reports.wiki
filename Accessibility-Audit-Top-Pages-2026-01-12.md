@@ -2,7 +2,7 @@
 
 Fetching analytics data for all WYE subsites. Property ID: 478143098. Days: 90
 
-| [ Looker Studio Axe Accessibility Report](https://lookerstudio.google.com/reporting/cd7951a1-5c62-4bb2-a576-a4a56bd98bed) | [Color Contrast Analyzer](https://dequeuniversity.com/rules/axe/4.11/color-contrast?application=webdriverjs) | [ Google Sheets Axe Accessibility Report](https://lookerstudio.google.com/reporting/cd7951a1-5c62-4bb2-a576-a4a56bd98bed) |
+| [ Looker Studio Axe Accessibility Report](https://lookerstudio.google.com/reporting/cd7951a1-5c62-4bb2-a576-a4a56bd98bed) | [Color Contrast Analyzer](https://dequeuniversity.com/rules/axe/4.11/color-contrast?application=webdriverjs) | [ Google Sheets Axe Accessibility Report](https://docs.google.com/spreadsheets/d/1f95khumFo8heyK-ISpoG4fZaFA9s4u5dPF9nlEwIefY/edit?gid=0#gid=0) |
 | --- | --- | --- |
 
 <details>
