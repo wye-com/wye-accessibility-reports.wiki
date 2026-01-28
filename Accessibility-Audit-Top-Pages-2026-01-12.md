@@ -2,7 +2,8 @@
 
 Fetching analytics data for all WYE subsites. Property ID: 478143098. Days: 90
 
-[WYE Axe Accessibility Report](https://lookerstudio.google.com/reporting/cd7951a1-5c62-4bb2-a576-a4a56bd98bed)
+| [ Looker Studio Axe Accessibility Report](https://lookerstudio.google.com/reporting/cd7951a1-5c62-4bb2-a576-a4a56bd98bed) | [Color Contrast Analyzer](https://dequeuniversity.com/rules/axe/4.11/color-contrast?application=webdriverjs) | [ Google Sheets Axe Accessibility Report](https://lookerstudio.google.com/reporting/cd7951a1-5c62-4bb2-a576-a4a56bd98bed) |
+| --- | --- | --- |
 
 <details>
 
@@ -44,7 +45,6 @@ https://wye.com/
 </details>
 
 <details>
-
 <summary><h3>WYE Cares</h3></summary>
 
 https://wye.com/cares
@@ -94,10 +94,11 @@ https://wye.com/cares
 	3 pageviews - [Last Audited: 2026-01-12]
 	- ![blog before](./screenshot-changes/cares/CleanShot-2026-01-12-at-17.01.07.png)
 	- ![blog after](./screenshot-changes/cares/CleanShot-2026-01-12-at-17.15.14.png)
-
 </details>
 
-## WYE Core (wye.com/core/)
+<details>
+
+<summary><h3>WYE Core</h3></summary>
 
 https://wye.com/core
 
@@ -145,7 +146,10 @@ https://wye.com/core
 	- ![blog post before](./screenshot-changes/core/CleanShot-2026-01-12-at-18.05.12.png)
 	- ![blog post after](./screenshot-changes/core/CleanShot-2026-01-12-at-18.16.48.png)
 
-## WYE Print (wye.com/print/)
+</details>
+
+<details>
+<summary><h3>WYE Print</h3></summary>
 
 https://wye.com/print
 
@@ -224,8 +228,11 @@ https://wye.com/print
 		- ![resources before](./screenshot-changes/CleanShot-2026-01-12-at-15.25.23.png)
 	- after
 		- ![resources after](./screenshot-changes/CleanShot-2026-01-12-at-15.47.54.png)
+</details>
 
-## WYE Sight (wye.com/sight/)
+<details>
+
+<summary><h3>WYE Sight</h3></summary>
 
 https://wye.com/sight
 
@@ -276,6 +283,7 @@ https://wye.com/sight
 
 	6 pageviews - [Last Audited: 2026-01-12]
 	- (pending) Elements must meet minimum color contrast ratio - [DU Color Contrast](https://dequeuniversity.com/rules/axe/4.11/color-contrast?application=AxeChrome)
+</details>
 
 ## WYE AI (wye.com/ai/)
 
