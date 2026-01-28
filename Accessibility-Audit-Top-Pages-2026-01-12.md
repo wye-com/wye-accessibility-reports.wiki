@@ -170,19 +170,19 @@ https://wye.com/print
 	
 	### Heading levels - [DU Heading Levels](https://dequeuniversity.com/rules/axe/4.11/heading-order?application=AxeChrome)
 	
-		Before
+		- Before
 		
-			![print/pricing before](./screenshot-changes/CleanShot-2026-01-12-at-15.18.27.png)
+			- ![print/pricing before](./screenshot-changes/CleanShot-2026-01-12-at-15.18.27.png)
 			
-		After
+		- After
 		
-			![print/pricing after](./screenshot-changes/CleanShot-2026-01-12-at-15.20.55.png)
+			- ![print/pricing after](./screenshot-changes/CleanShot-2026-01-12-at-15.20.55.png)
 	
 	### Color contrast
 	
-		Navigation failing with current color
+		- Navigation failing with current color
 		
-		![current colors](./screenshot-changes/print-color-contrast.png)
+			- ![current colors](./screenshot-changes/print-color-contrast.png)
 		
 		<details>
 		<summary>Navigation Color Options</summary>
