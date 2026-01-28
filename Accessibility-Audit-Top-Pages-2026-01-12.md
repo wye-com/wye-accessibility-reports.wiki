@@ -178,13 +178,14 @@ https://wye.com/print
 		
 			- ![print/pricing after](./screenshot-changes/CleanShot-2026-01-12-at-15.20.55.png)
 	
-	- ### Color contrast
-		<details>
-		<summary>Navigation</summary>
-		
-		Failing with current color
+	- Color contrast
+	
+		Navigation failing with current color
 		
 		![current colors](./screenshot-changes/print-color-contrast.png)
+		
+		<details>
+		<summary>Navigation Color Options</summary>
 		
 		Minimal contrast color
 		
